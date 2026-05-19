@@ -1,0 +1,14 @@
+{
+  "name": "foris-challenge",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix auth && npm install --prefix game",
+    "dev": "concurrently -n auth,game -c blue,magenta \"npm run dev --prefix auth\" \"npm run dev --prefix game\"",
+    "dev:auth": "npm run dev --prefix auth",
+    "dev:game": "npm run dev --prefix game"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

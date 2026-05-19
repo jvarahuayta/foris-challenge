@@ -1,0 +1,36 @@
+@import "./reset.css";
+
+:root {
+  --primary-color: #a2f2f9;
+  --secondary-color: #d8e054;
+  --background-color: #1c1d3b;
+  --text-color: #000000;
+
+  --paper-background-color: #ffffff;
+
+  --font-family: "Montserrat", sans-serif;
+
+  --button-primary-background-color: #a2f2f9;
+  --button-primary-foreground-color: #233a59;
+  --button-primary-border-color: #d8e054;
+  --button-primary-hover-background-color: #49d5e1;
+  --button-primary-hover-foreground-color: #233a59;
+  --button-primary-hover-border-color: #e6ec59;
+  --button-primary-active-background-color: #1a7a83;
+  --button-primary-active-foreground-color: #ffffff;
+  --button-primary-active-border-color: #e6ec59;
+
+  --button-secondary-background-color: #d8e054;
+  --button-secondary-foreground-color: #233a59;
+  --button-secondary-border-color: #a2f2f9;
+  --button-secondary-hover-background-color: #b1b83b;
+  --button-secondary-hover-foreground-color: #233a59;
+  --button-secondary-hover-border-color: #a2f2f9;
+  --button-secondary-active-background-color: #73781c;
+  --button-secondary-active-foreground-color: #ffffff;
+  --button-secondary-active-border-color: #a2f2f9;
+}
+
+* {
+  box-sizing: border-box;
+}
